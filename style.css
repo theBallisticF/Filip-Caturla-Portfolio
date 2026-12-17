@@ -1,0 +1,279 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #222222;
+  background-color: #ffffff;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+  color: #1e2a4a;
+}
+
+h2 {
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+a {
+  color: #2b4fd8;
+}
+
+a:hover {
+  color: #e8662b;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+section {
+  padding: 70px 0;
+  scroll-margin-top: 60px; /* so the sticky menu doesn't cover the title */
+}
+
+h3 {
+  font-size: 24px;
+}
+
+.label {
+  color: #e8662b;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 5px;
+}
+
+.caption {
+  font-size: 14px;
+  color: #666666;
+}
+
+/* navigation */
+.navbar {
+  background-color: #1e2a4a;
+  padding: 18px 0;
+  position: sticky;
+  top: 0;
+}
+
+.navbar a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-right: 25px;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  color: #e8662b;
+}
+
+/* intro  */
+.intro {
+  padding: 80px 0 60px;
+  background-color: #f4f6fb;
+}
+
+.course {
+  color: #e8662b;
+  font-weight: 600;
+  margin: 0;
+}
+
+.intro h1 {
+  font-size: 72px;
+  margin: 5px 0 30px;
+}
+
+.intro-text {
+  display: flex;
+  gap: 50px;
+}
+
+.intro-text > * {
+  flex: 1;
+}
+
+.intro-text p {
+  margin-top: 0;
+}
+
+.lead {
+  font-size: 24px;
+}
+
+/* projects */
+.project {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 30px 0;
+  border-top: 1px solid #dddddd;
+}
+
+.project-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.project-media {
+  flex: 1;
+  min-width: 300px;
+}
+
+.project-media.full {
+  flex-basis: 100%;
+}
+
+.project-media img {
+  border: 1px solid #dddddd;
+}
+
+.video {
+  position: relative;
+  padding-bottom: 56.25%; /* 16:9 */
+  height: 0;
+  background-color: #000000;
+}
+
+.video iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* experience */
+#experience {
+  background-color: #f4f6fb;
+}
+
+.job {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.job-title {
+  flex: 1;
+  min-width: 250px;
+}
+
+.job-title h3 {
+  margin-bottom: 0;
+}
+
+.job-details {
+  flex: 2;
+  min-width: 300px;
+}
+
+.job-details p {
+  margin-top: 0;
+}
+
+.screenshots img {
+  border: 1px solid #dddddd;
+  margin-top: 25px;
+}
+
+/* skills */
+#skills {
+  background-color: #1e2a4a;
+  color: #ffffff;
+}
+
+#skills h2 {
+  color: #ffffff;
+}
+
+.skills-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.skills-table th,
+.skills-table td {
+  text-align: left;
+  padding: 14px 10px;
+  border-bottom: 1px solid #3a4670;
+  vertical-align: top;
+}
+
+.skills-table th {
+  width: 35%;
+  color: #ffb27a;
+  font-weight: 600;
+}
+
+/* contact */
+.email {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+/* footer */
+footer {
+  background-color: #f4f6fb;
+  padding: 20px 0;
+  font-size: 14px;
+  color: #666666;
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 700px) {
+  .intro h1 {
+    font-size: 44px;
+  }
+
+  .intro-text {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .lead {
+    font-size: 20px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  .email {
+    font-size: 22px;
+  }
+
+  .navbar a {
+    margin-right: 14px;
+    font-size: 15px;
+  }
+
+  .skills-table th,
+  .skills-table td {
+    display: block;
+    width: 100%;
+    border: none;
+    padding: 4px 0;
+  }
+
+  .skills-table tr {
+    display: block;
+    border-bottom: 1px solid #3a4670;
+    padding: 10px 0;
+  }
+}
